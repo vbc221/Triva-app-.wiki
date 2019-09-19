@@ -1,10 +1,12 @@
 ## Description:
 Created a quiz app that tests your knowledge on capitals of different countries. Quiz contains 10 questions and tracks your correct and wrong answers throughout the quiz. 
 
+## Wireframe:
+![](https://github.com/vbc221/Triva-app-/blob/master/images/wireframe1.jpg)
+![](https://github.com/vbc221/Triva-app-/blob/master/images/wireframe2.jpg)
+![](https://github.com/vbc221/Triva-app-/blob/master/images/wireframe3.jpg)
 ## Brief Example:
-
-
-
+![](https://github.com/vbc221/Triva-app-/blob/master/images/app.png)
 ## List of Features / User Stories
 For the project I planned to be able to:
  * Start the game on its own page
